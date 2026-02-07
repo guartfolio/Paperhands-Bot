@@ -1,0 +1,18 @@
+{
+  "-4897210964": {
+    "type": "wheel",
+    "creator": "6159139963",
+    "wager": 1,
+    "players": [
+      {
+        "id": "6159139963",
+        "name": "guartfolio"
+      },
+      {
+        "id": "1712433590",
+        "name": "Frank"
+      }
+    ],
+    "status": "waiting"
+  }
+}
